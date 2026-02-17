@@ -1,0 +1,16 @@
+# 1. Navigate to the deploy folder
+cd /Users/admin/.gemini/antigravity/playground/perihelion-magnetar/deploy
+
+# 2. Initialize Git
+git init
+git add .
+git commit -m "Initial launch"
+
+# 3. Rename branch to main
+git branch -M main
+
+# 4. Connect to your new GitHub Key (Replace URL below with YOUR repo URL)
+git remote add origin https://github.com/YOUR_USERNAME/wealth-bridge-lp.git
+
+# 5. Push code
+git push -u origin main
